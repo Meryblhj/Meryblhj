@@ -1,16 +1,13 @@
-## Hi there 👋
+# Bonjour, je suis Maryem 👋
 
-<!--
-**Meryblhj/Meryblhj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en dernière année du Master ADIA (Analytique des Données et IA), Université Ibn Zohr, Agadir.
+À la recherche d'un **PFE de 6 mois en Data/IA, à partir de février 2027**.
 
-Here are some ideas to get you started:
+## Compétences
+- **Langages :** Python, C, SQL
+- **ML / IA :** Scikit-learn, PyTorch, TensorFlow, OpenCV, YOLOv8, RAG, Hugging Face
+- **Big Data :** Spark, HDFS/MinIO, Data Lakehouse, Apache Hudi
+- **Backend & outils :** FastAPI, Flask, Docker, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+[LinkedIn](https://linkedin.com/in/maryem-mahtaj-5b948a266) · maryem.mahtaj.66@edu.uiz.ac.ma
